@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NoirFrame Studio — Photographer</title>
+    <meta name="description" content="NoirFrame Studio — cinematic portrait & lifestyle photography. Book a session." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=DM+Serif+Display&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header" id="top">
+        <div class="container nav">
+            <a class="brand" href="#top" aria-label="NoirFrame Studio">
+                <span class="mark" aria-hidden="true"></span>
+                <span class="brand-text">
+                    <span class="name">NoirFrame</span>
+                    <span class="tag">cinematic photography</span>
+                </span>
+            </a>
+
+            <nav class="links" aria-label="Primary navigation">
+                <a href="#work">Work</a>
+                <a href="#packages">Packages</a>
+                <a href="#process">Process</a>
+                <a href="#contact">Book</a>
+            </nav>
+
+            <div class="actions">
+                <button class="icon-btn" id="menuBtn" aria-label="Open menu">☰</button>
+                <a class="btn btn-outline" href="#work">View work</a>
+                <a class="btn btn-primary" href="#contact">Book</a>
+            </div>
+        </div>
+
+        <div class="mobile" id="mobileMenu" aria-hidden="true">
+            <a class="mobile-link" href="#work">Work</a>
+            <a class="mobile-link" href="#packages">Packages</a>
+            <a class="mobile-link" href="#process">Process</a>
+            <a class="mobile-link" href="#contact">Book</a>
+            <a class="btn btn-primary" href="#contact">Book</a>
+        </div>
+    </header>
+
+    <!-- Hero with photo transition -->
+    <main>
+        <section class="hero">
+            <div class="hero-media" aria-label="Hero slideshow">
+                <!-- Two layers for crossfade -->
+                <div class="hero-slide is-active" id="heroA"></div>
+                <div class="hero-slide" id="heroB"></div>
+
+                <div class="hero-overlay" aria-hidden="true"></div>
+            </div>
+
+            <div class="container hero-content">
+                <div class="hero-left">
+                    <div class="kicker">Portrait • lifestyle • events</div>
+                    <h1>Photographs that feel like a film still.</h1>
+                    <p class="sub">
+                        Moody tones, clean composition, and an effortless atmosphere.
+                        Based in Vilnius — available for portraits, couples, and brand sessions.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a class="btn btn-primary" href="#contact">Book a session</a>
+                        <a class="btn btn-outline" href="#packages">See packages</a>
+                    </div>
+
+                    <div class="stats">
+                        <div class="stat"><b>120+</b><span>sessions</span></div>
+                        <div class="stat"><b>48h</b><span>preview delivery</span></div>
+                        <div class="stat"><b>4.9</b><span>rating</span></div>
+                    </div>
+                </div>
+
+                <aside class="hero-right">
+                    <div class="mini-card">
+                        <div class="mini-title">Next available</div>
+                        <div class="mini-value">This weekend • 2 slots</div>
+                        <div class="mini-line"></div>
+                        <div class="mini-note">DM to reserve your time.</div>
+                        <a class="mini-link" href="#contact">Book →</a>
+                    </div>
+
+                    <div class="pill-row">
+                        <span class="pill">Natural direction</span>
+                        <span class="pill">Editorial light</span>
+                        <span class="pill">Cinematic grade</span>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Work (masonry-ish grid) -->
+        <section class="section" id="work">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Selected work</h2>
+                    <p>Different crops + editorial spacing (visually very different from your beauty pages).</p>
+                </div>
+
+                <div class="work-grid">
+                    <figure class="shot tall" data-caption="Portrait • golden hour"></figure>
+                    <figure class="shot" data-caption="Couple • city lights"></figure>
+                    <figure class="shot wide" data-caption="Brand • minimal set"></figure>
+                    <figure class="shot" data-caption="Lifestyle • street"></figure>
+                    <figure class="shot tall" data-caption="Portrait • studio"></figure>
+                    <figure class="shot" data-caption="Event • candid"></figure>
+                </div>
+
+                <div class="note">Tip: later swap these demo photos with your own (or client-approved).</div>
+            </div>
+        </section>
+
+        <!-- Packages -->
+        <section class="section" id="packages">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Packages</h2>
+                    <p>Clear offers help clients decide quickly.</p>
+                </div>
+
+                <div class="packages">
+                    <article class="card">
+                        <div class="card-top">
+                            <h3>Mini</h3>
+                            <div class="price">90€</div>
+                        </div>
+                        <ul class="list">
+                            <li>30 min session</li>
+                            <li>10 edited photos</li>
+                            <li>1 location</li>
+                            <li>48h previews</li>
+                        </ul>
+                        <a class="btn btn-outline w-full" href="#contact">Book Mini</a>
+                    </article>
+
+                    <article class="card featured">
+                        <div class="badge">Most chosen</div>
+                        <div class="card-top">
+                            <h3>Signature</h3>
+                            <div class="price">160€</div>
+                        </div>
+                        <ul class="list">
+                            <li>75 min session</li>
+                            <li>25 edited photos</li>
+                            <li>2 locations</li>
+                            <li>Outfit guidance</li>
+                        </ul>
+                        <a class="btn btn-primary w-full" href="#contact">Book Signature</a>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <h3>Brand</h3>
+                            <div class="price">240€</div>
+                        </div>
+                        <ul class="list">
+                            <li>2h session</li>
+                            <li>50 edited photos</li>
+                            <li>Shot list planning</li>
+                            <li>Ideal for business</li>
+                        </ul>
+                        <a class="btn btn-outline w-full" href="#contact">Book Brand</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process -->
+        <section class="section" id="process">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Process</h2>
+                    <p>Simple, calm, professional.</p>
+                </div>
+
+                <div class="process">
+                    <div class="step">
+                        <div class="num">01</div>
+                        <div>
+                            <b>Message & mood</b>
+                            <p>Tell me your vibe (cinematic / clean / romantic). We’ll pick a date and style.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="num">02</div>
+                        <div>
+                            <b>Session</b>
+                            <p>I guide you naturally — no awkward posing. We keep it relaxed and real.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="num">03</div>
+                        <div>
+                            <b>Delivery</b>
+                            <p>Previews in 48h. Final gallery within 7–10 days (depends on package).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <div class="container contact">
+                <div class="contact-card">
+                    <h2>Book your session</h2>
+                    <p class="sub">
+                        Send your preferred date + package. I’ll confirm availability and answer questions.
+                    </p>
+
+                    <div class="contact-lines">
+                        <div><b>Instagram</b><span>@noirframe.photo</span></div>
+                        <div><b>Email</b><span>hello@noirframe.studio</span></div>
+                        <div><b>City</b><span>Vilnius</span></div>
+                    </div>
+
+                    <div class="contact-actions">
+                        <a class="btn btn-primary" href="https://instagram.com" target="_blank" rel="noopener">Message
+                            on Instagram</a>
+                        <a class="btn btn-outline" href="mailto:hello@noirframe.studio">Email</a>
+                    </div>
+
+                    <div class="micro">Portfolio note: replace placeholders with real details later.</div>
+                </div>
+
+                <div class="map card" aria-label="Map">
+                    <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        src="https://www.google.com/maps?q=Vilnius&output=embed"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container footer-row">
+                <div>© <span id="year"></span> NoirFrame Studio</div>
+                <div class="footer-links">
+                    <a href="#work">Work</a>
+                    <a href="#packages">Packages</a>
+                    <a href="#process">Process</a>
+                    <a href="#contact">Book</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
